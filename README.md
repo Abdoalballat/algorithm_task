@@ -1,0 +1,2 @@
+# algorithm_task
+algorithm_task_for_collage
